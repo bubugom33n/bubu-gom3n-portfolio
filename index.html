@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bubu Gom3n | Art Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Titan+One&display=swap" rel="stylesheet">
+
+    <meta name="description"
+          content="Portfólio artístico de Bubu Gom3n. Ilustrações, personagens originais, fanarts e commissions.">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ===== HEADER ===== -->
+
+    <header class="header" id="top">
+
+        <div class="main-banner">
+            <img src="images-02/banner-fofo.png"
+                 alt="Bubu Gom3n Art Banner">
+        </div>
+
+        <div class="header-content">
+            <h1>✨ BUBU GOM3N ✨</h1>
+
+            <p class="subtitle">
+                ILLUSTRATOR · CHARACTER ARTIST
+            </p>
+
+            <p class="specialties">
+                Chibi | Semi-Realism | Original Characters | Fanarts | Banners and more
+            </p>
+        </div>
+
+    </header>
+
+
+    <main class="container">
+
+        <!-- ===== SELECTED WORKS ===== -->
+
+        <section class="section" id="portfolio">
+
+            <div class="section-heading">
+                <h2>SELECTED WORKS</h2>
+
+                <p>
+                    A collection of my illustrations and characters.
+                </p>
+            </div>
+
+            <!-- Filtros criados pelo JavaScript -->
+
+            <div class="gallery-filters" id="galleryFilters"></div>
+
+            <!-- Galeria criada pelo JavaScript -->
+
+            <div class="gallery" id="gallery"></div>
+
+        </section>
+
+
+        <!-- ===== COMMISSIONS ===== -->
+
+        <section class="section info" id="commissions">
+
+            <div class="section-heading">
+                <h2>COMMISSIONS OPEN</h2>
+
+                <p>Bring your characters and ideas to life!</p>
+            </div>
+
+            <div class="services">
+
+                <article class="service">
+
+                    <img src="images-02/reference-sheet.png"
+                         alt="Reference Sheet"
+                         loading="lazy">
+
+                    <div class="service-info">
+                        <h3>Reference Sheet</h3>
+                        <p>Character design and visual references.</p>
+                        <strong>R$ 30</strong>
+                    </div>
+
+                </article>
+
+
+                <article class="service">
+
+                    <img src="images-02/olhos-base.jpg"
+                         alt="Couple Base"
+                         loading="lazy">
+
+                    <div class="service-info">
+                        <h3>Couple Base / Self-Ship</h3>
+                        <p>Illustrations for couples and characters.</p>
+                        <strong>R$ 20</strong>
+                    </div>
+
+                </article>
+
+
+                <article class="service">
+
+                    <img src="images-02/chibi.png"
+                         alt="Chibi Illustration"
+                         loading="lazy">
+
+                    <div class="service-info">
+                        <h3>Chibi</h3>
+                        <p>Cute and stylized character illustrations.</p>
+                        <strong>R$ 10</strong>
+                    </div>
+
+                </article>
+
+
+                <article class="service">
+
+                    <img src="images-02/icon-chibi.png"
+                         alt="Character Icons"
+                         loading="lazy">
+
+                    <div class="service-info">
+                        <h3>Icons</h3>
+                        <p>Personalized character icons.</p>
+                        <strong>R$ 10</strong>
+                    </div>
+
+                </article>
+
+            </div>
+
+            <div class="commission-note">
+                <p>
+                    *Prices are starting values. Additional fees may
+                    apply depending on the complexity of the artwork.
+                </p>
+            </div>
+
+            <a class="action-link"
+               href="commission-sheet.html">
+                View Commission Sheet
+            </a>
+
+        </section>
+
+
+        <!-- ===== CONTACT ===== -->
+
+        <section class="section info" id="contact">
+
+            <div class="section-heading">
+                <h2>CONTACT</h2>
+
+                <p>
+                    Have an idea or want to commission an illustration?
+                    Feel free to contact me!
+                </p>
+            </div>
+
+            <div class="contact-links">
+
+                <a class="action-link"
+                   href="https://www.reddit.com/user/BubuGom3n/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Reddit
+                </a>
+
+                <a class="action-link"
+                   href="https://www.instagram.com/bubugom3n/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Instagram
+                </a>
+                <a> 
+                     <button type="button"
+            class="discord-user"
+            id="discordButton">
+            My Discord ID
+    </button>
+
+                <a/>
+                
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ===== FOOTER ===== -->
+
+    <footer class="footer">
+        <p>
+            © 2026 Bubu Gom3n · All artwork belongs to its respective artist.
+        </p>
+    </footer>
+
+
+    <!-- ===== BACK TO TOP ===== -->
+
+    <button id="toTop"
+            class="to-top"
+            aria-label="Back to top">
+        ↑
+    </button>
+
+
+    <!-- ===== LIGHTBOX ===== -->
+
+    <div class="lightbox"
+         id="lightbox"
+         aria-hidden="true">
+
+        <div class="lightbox-content"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="lightboxTitle">
+
+            <button class="lightbox-close"
+                    id="lightboxClose"
+                    aria-label="Close">
+                ×
+            </button>
+
+            <img id="lightboxImg" src="" alt="">
+
+            <div class="lightbox-info">
+
+                <h2 id="lightboxTitle"></h2>
+
+                <p id="lightboxDesc"></p>
+
+                <span id="lightboxCat"></span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
